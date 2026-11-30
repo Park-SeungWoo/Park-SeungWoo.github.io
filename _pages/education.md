@@ -64,5 +64,31 @@ nav_order: 1
             California, USA
         </div>
         </div>
+        <hr>
+        <div class="row mt-4 mb-4">
+        <div class="col-sm-3">
+            <div class="font-weight-bold">
+            Mar. 2019 – Aug. 2024
+            </div>
+        </div>
+        <div class="col-sm-7">
+            <h4 class="font-weight-bold mb-1">
+            Hansei University
+            </h4>
+            <div>
+            Department of ICT convergence
+            </div>
+            <div class="mt-2">
+            <i>Bachelor of Science in Engineering</i>
+            </div>
+            <div>
+            GPA: 4.41 / 4.5
+            </div>
+        </div>
+        <div class="col-sm-2 text-sm-right">
+            Gunpo,<br>
+            South Korea
+        </div>
+        </div>
     </div>
 </div>

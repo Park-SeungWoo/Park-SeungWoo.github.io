@@ -8,7 +8,7 @@ profile:
   align: right
   image: me.png
   image_circular: true # crops the image to make it circular
-  more_info: >
+  more_info: Park SeungWoo
     
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -25,8 +25,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Curious about intelligence, learning, and the nature of human cognition.
+Curious about self-consciousness and the nature of human cognition.
 
-I am interested in exploring the computational principles underlying biological intelligence and translating these insights into new approaches to artificial intelligence.
+I am interested in exploring the computational principles underlying cognitive functions and translating these insights into new approaches to artificial intelligence.
 
 I believe that meaningful discoveries often emerge at the intersection of different disciplines.
